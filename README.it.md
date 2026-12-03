@@ -88,8 +88,7 @@ verifica MD5.
 
 ## Crediti e licenze
 
-- Gioco, personaggi, grafica, musica e marchi: © 2001-2002 Ferrero e Ubi Soft Entertainment. Ridistribuiti
-  con il permesso dei titolari dei diritti. Non sono coperti dalla licenza di questo repository.
+- Gioco, personaggi, grafica, musica e marchi: © 2001-2002 Ferrero e Ubi Soft Entertainment.
 - cnc-ddraw: © FunkyFr3sh, licenza MIT (inclusa nella release come `cnc-ddraw LICENSE.txt`).
 - acefile: © Daniel Roethlisberger, licenza BSD a 2 clausole (`tools/third_party/acefile/LICENSE.md`).
 - Gli script di build in `tools/`: licenza MIT, vedi [LICENSE](LICENSE).
