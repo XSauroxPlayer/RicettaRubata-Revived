@@ -89,7 +89,6 @@ check.
 ## Credits and licences
 
 - Game, characters, artwork, music and trademarks: © 2001-2002 Ferrero and Ubi Soft Entertainment.
-  Redistributed with the rights holders' permission. They are not covered by this repository's licence.
 - cnc-ddraw: © FunkyFr3sh, MIT licence (included in the release as `cnc-ddraw LICENSE.txt`).
 - acefile: © Daniel Roethlisberger, BSD 2-clause licence (`tools/third_party/acefile/LICENSE.md`).
 - The build scripts in `tools/`: MIT licence, see [LICENSE](LICENSE).
