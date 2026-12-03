@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Main menu](docs/menu.png)
 
 **Alla ricerca della ricetta rubata** ("In search of the stolen recipe") is a 2D platformer that Ferrero and
@@ -92,3 +94,7 @@ check.
 - cnc-ddraw: © FunkyFr3sh, MIT licence (included in the release as `cnc-ddraw LICENSE.txt`).
 - acefile: © Daniel Roethlisberger, BSD 2-clause licence (`tools/third_party/acefile/LICENSE.md`).
 - The build scripts in `tools/`: MIT licence, see [LICENSE](LICENSE).
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

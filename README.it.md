@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Menu principale](docs/menu.png)
 
 **Alla ricerca della ricetta rubata** è il platform 2D che Ferrero e Ubi Soft Italia regalavano nel 2001-2002
@@ -92,3 +94,7 @@ verifica MD5.
 - cnc-ddraw: © FunkyFr3sh, licenza MIT (inclusa nella release come `cnc-ddraw LICENSE.txt`).
 - acefile: © Daniel Roethlisberger, licenza BSD a 2 clausole (`tools/third_party/acefile/LICENSE.md`).
 - Gli script di build in `tools/`: licenza MIT, vedi [LICENSE](LICENSE).
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).
