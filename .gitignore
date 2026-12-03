@@ -1,0 +1,9 @@
+# The original packages and everything extracted from them: never commit them.
+# The playable game is published as a release asset instead.
+*novablog*/
+*Novablog*/
+build/
+dist/
+*.zip
+
+__pycache__/
